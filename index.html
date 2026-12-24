@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Behind the Screen, Beyond the Joke | #BehindTheScreen — PRAD461</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#050b16',
+              900: '#0a1224',
+              800: '#101d36',
+              700: '#1a2c4f',
+            },
+            cyanx: {
+              400: '#38bdf8',
+              500: '#0ea5e9',
+            },
+            coralx: {
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #050b16;
+      color: #e2e8f0;
+    }
+    .grid-bg {
+      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .glass-card {
+      background: rgba(10, 18, 36, 0.72);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.14);
+    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-cyanx-500/30 selection:text-white overflow-x-hidden">
+
+  <!-- Navigation Header -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-navy-950/80 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyanx-500 to-coralx-500 flex items-center justify-center font-display font-bold text-navy-950 text-sm shadow-lg shadow-cyanx-500/20">
+          #
+        </span>
+        <span class="font-display font-bold text-white tracking-tight text-sm sm:text-base">
+          BehindTheScreen
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#problem" class="hover:text-cyanx-400 transition-colors">Problem</a>
+        <a href="#objectives" class="hover:text-cyanx-400 transition-colors">Objectives</a>
+        <a href="#strategy" class="hover:text-cyanx-400 transition-colors">Strategy</a>
+        <a href="#pause-tool" class="hover:text-coralx-500 transition-colors">5s Pause Tool</a>
+        <a href="#gallery" class="hover:text-cyanx-400 transition-colors">Creative Assets</a>
+        <a href="#timeline" class="hover:text-cyanx-400 transition-colors">Timeline</a>
+      </nav>
+
+      <a href="#gallery" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyanx-500 hover:bg-cyanx-400 text-navy-950 font-semibold text-xs sm:text-sm transition-all shadow-lg shadow-cyanx-500/20">
+        View Assets
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="hero" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 grid-bg border-b border-slate-800/80 overflow-hidden">
+    <!-- Decorative Glows -->
+    <div class="pointer-events-none absolute -top-24 left-1/4 w-96 h-96 bg-cyanx-500/15 rounded-full blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 right-1/4 w-96 h-96 bg-coralx-500/10 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-cyanx-500/30 text-cyanx-400 text-xs font-semibold tracking-wide uppercase mb-6">
+          <span class="w-2 h-2 rounded-full bg-coralx-500 animate-pulse"></span>
+          PRAD461 Social Responsibility Campaign Management
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.08] tracking-tight">
+          Behind the Screen,<br />
+          <span class="bg-gradient-to-r from-cyanx-400 via-sky-300 to-coralx-500 bg-clip-text text-transparent">
+            Beyond the Joke
+          </span>
+        </h1>
+
+        <p class="mt-6 text-xl sm:text-2xl font-display font-medium text-coralx-500">
+          “One reply can ruin a week; one pause can change it.”
+        </p>
+
+        <p class="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          Navigating the Line Between Free Expression and Cyberbullying: Digital Responsibility, Self-Protection, and Measured Action.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#strategy" class="px-6 py-3.5 rounded-xl bg-cyanx-500 hover:bg-cyanx-400 text-navy-950 font-semibold text-sm sm:text-base transition-all shadow-lg shadow-cyanx-500/25">
+            Explore Campaign Strategy
+          </a>
+          <a href="#gallery" class="px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-slate-700 text-white font-semibold text-sm sm:text-base transition-all">
+            Creative Assets &amp; Instagram Mockups
+          </a>
+          <span class="px-4 py-2 rounded-lg bg-navy-900 border border-slate-800 text-cyanx-400 font-display font-semibold text-sm">
+            #BehindTheScreen
+          </span>
+        </div>
+      </div>
+
+      <!-- Quick Stats Strip -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-display text-2xl sm:text-3xl font-bold text-white">4 Weeks</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1">Rollout &amp; Evaluation Window</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-display text-2xl sm:text-3xl font-bold text-cyanx-400">2+ Formats</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1">Poster Series &amp; Social Carousel</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-display text-2xl sm:text-3xl font-bold text-coralx-500">15,000+</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1">Target Impressions / Reach</div>
+        </div>
+        <div class="glass-card rounded-2xl p-5">
+          <div class="font-display text-2xl sm:text-3xl font-bold text-white">400+</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1">QR Guide Visits Over 4 Weeks</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PROBLEM IDENTIFICATION & RESEARCH -->
+  <section id="problem" class="py-20 sm:py-28 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-cyanx-400 text-xs font-semibold uppercase tracking-widest">01 / Problem Identification &amp; Research</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-white">
+          The Dual Reality of Life Online
+        </h2>
+        <p class="mt-4 text-slate-300 leading-relaxed">
+          Behind the Screen, Beyond the Joke (<span class="text-cyanx-400 font-medium">#BehindTheScreen</span>) is designed around the dual reality of digital culture. Rather than dismissing online spaces as purely destructive, it confronts how everyday “just joking” replies, decontextualized screenshots, and coordinated pile-ons derail well-being, relationships, and reputation.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="glass-card rounded-2xl p-7 border-l-4 border-l-cyanx-500">
+          <h3 class="font-display text-xl font-bold text-white mb-3">Voice, Visibility &amp; Accountability</h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Digital public spheres allow marginalized voices to be heard, foster solidarity, and demand real-world accountability. Heavy-handed bans or blanket censorship create fresh tensions around free expression and civic participation.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 border-l-4 border-l-coralx-500">
+          <h3 class="font-display text-xl font-bold text-white mb-3">Anonymity, Pile-Ons &amp; Harm</h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Those same dynamics curdle into disproportionate targeting under anonymity and crowd pressure. Young people’s experiences with online mistreatment trend upward over time, while a substantial share of bystanders remain silent—amplifying anxiety, isolation, and reputational harm.
+          </p>
+        </div>
+      </div>
+
+      <!-- Dual-Reality Takeaway Callout -->
+      <div class="mt-8 rounded-2xl p-7 sm:p-8 bg-gradient-to-r from-navy-800 via-navy-800/90 to-coralx-600/15 border border-coralx-500/30 flex flex-col md:flex-row md:items-center gap-6">
+        <div class="shrink-0 w-12 h-12 rounded-xl bg-coralx-500/20 border border-coralx-500/40 flex items-center justify-center text-coralx-500 font-display font-bold text-xl">
+          !
+        </div>
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-coralx-500 mb-1">Dual-Reality Takeaway</div>
+          <p class="text-white font-medium text-base sm:text-lg leading-relaxed">
+            “Online culture can generate real public value through solidarity and voice—yet a single thread can also fracture someone’s week, standing, or career.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AIM, SMART OBJECTIVES & TARGET AUDIENCE -->
+  <section id="objectives" class="py-20 sm:py-28 bg-navy-900/40 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-cyanx-400 text-xs font-semibold uppercase tracking-widest">02 / Aim, Objectives &amp; Audience</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-white">
+          Overall Aim &amp; Measurable SMART Targets
+        </h2>
+        <p class="mt-4 text-slate-300 leading-relaxed">
+          <strong class="text-white">Overall Aim:</strong> Safeguard space for free expression and constructive critique while exposing the human cost of pile-ons and cyberbullying, equipping young adults with practical self-protection boundaries, and encouraging measured intervention.
+        </p>
+      </div>
+
+      <!-- SMART Objectives Grid -->
+      <div class="grid md:grid-cols-3 gap-6 mb-14">
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-cyanx-500/15 text-cyanx-400 text-xs font-semibold mb-4">Awareness</span>
+            <h3 class="font-display text-2xl font-bold text-white">15,000+ Reach</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Generate 15,000+ impressions/reach and 400+ QR guide visits over the 4-week campaign window.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 text-xs text-slate-400">
+            <span class="text-slate-300 font-medium">Verification:</span> Platform analytics &amp; QR logs
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-coralx-500/15 text-coralx-500 text-xs font-semibold mb-4">Attitude</span>
+            <h3 class="font-display text-2xl font-bold text-white">+15% Point Gain</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Achieve a +15 percentage-point gain in distinguishing constructive critique from pile-ons and recognizing harm.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 text-xs text-slate-400">
+            <span class="text-slate-300 font-medium">Verification:</span> Pre/post campus survey
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-semibold mb-4">Protection &amp; Action</span>
+            <h3 class="font-display text-2xl font-bold text-white">30%+ Pause Rate</h3>
+            <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+              Have 30%+ of respondents report pausing or using a protection step; secure 2+ student club chat pledges.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 text-xs text-slate-400">
+            <span class="text-slate-300 font-medium">Verification:</span> Post-survey &amp; club agreements
+          </div>
+        </div>
+      </div>
+
+      <!-- Target Audience Cards -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl p-7 bg-navy-800/70 border border-slate-700/80">
+          <div class="text-xs font-semibold uppercase tracking-wider text-cyanx-400 mb-2">Primary Audience</div>
+          <h3 class="font-display text-xl font-bold text-white mb-2">University Students &amp; Young Adults (Ages 18–25)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Active participants in group chats, short-form video feeds, and campus forums. Because moralizing lectures trigger reactance, realistic dilemmas and actionable safeguards resonate far better.
+          </p>
+        </div>
+
+        <div class="rounded-2xl p-7 bg-navy-800/70 border border-slate-700/80">
+          <div class="text-xs font-semibold uppercase tracking-wider text-coralx-500 mb-2">Secondary Audience</div>
+          <h3 class="font-display text-xl font-bold text-white mb-2">Club Leaders, Moderators &amp; Campus Media</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Community gatekeepers who shape moderation norms, adopt group-chat charters, and keep online campus debates grounded and accountable.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. COMMUNICATION STRATEGY & INTERACTIVE 5-SECOND PAUSE TOOL -->
+  <section id="strategy" class="py-20 sm:py-28 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-cyanx-400 text-xs font-semibold uppercase tracking-widest">03 / Communication Strategy</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-white">
+          Proportionality, Context &amp; Self-Protection
+        </h2>
+        <p class="mt-4 text-slate-300 leading-relaxed">
+          <strong class="text-white">Core Message:</strong> “Free speech and accountability matter; dogpiling and destruction are not responsibility.”
+        </p>
+      </div>
+
+      <!-- 3 Pillars -->
+      <div class="grid md:grid-cols-3 gap-6 mb-16">
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-cyanx-500/15 text-cyanx-400 font-display font-bold flex items-center justify-center mb-4">01</div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Context vs. Impact</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Separate claims from verified evidence, and refuse to amplify non-consensual screenshots or doxxing threads.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-coralx-500/15 text-coralx-500 font-display font-bold flex items-center justify-center mb-4">02</div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Personal Protection Toolkit</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Comment and notification limits, evidence preservation, peer check-ins, and clear mental-health referral links.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 font-display font-bold flex items-center justify-center mb-4">03</div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Low-Friction Intervention</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Take a 5-second pause, de-escalate the thread calmly, or reach out privately in DMs to support the targeted peer.
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive 5-Second Pause Widget -->
+      <div id="pause-tool" class="rounded-3xl p-6 sm:p-10 bg-gradient-to-br from-navy-800 to-navy-900 border border-cyanx-500/30 shadow-2xl">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-coralx-500/15 text-coralx-500 text-xs font-semibold uppercase tracking-wider mb-3">
+              Interactive Experience
+            </span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">
+              Try the 5-Second Pause
+            </h3>
+            <p class="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+              Before forwarding a screenshot or adding a “just joking” reply to a heated group chat, click the button below to experience a quick 5-second cooldown.
+            </p>
+          </div>
+
+          <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800">
+            <div class="text-xs text-slate-400 mb-3 flex items-center justify-between">
+              <span>Campus Group Chat • 42 members</span>
+              <span class="text-coralx-500 font-medium">Draft Reply</span>
+            </div>
+            <div class="space-y-2 mb-4">
+              <div class="bg-navy-800 text-slate-200 text-sm px-3.5 py-2 rounded-xl rounded-tl-sm w-fit">
+                did you see the screenshot? lol everyone is piling on
+              </div>
+              <div class="bg-cyanx-500/15 border border-cyanx-500/30 text-cyanx-300 text-sm px-3.5 py-2 rounded-xl rounded-tr-sm ml-auto w-fit">
+                “chill, it’s just a joke 😂”
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-3">
+              <button
+                id="pauseBtn"
+                onclick="startPauseTimer()"
+                class="w-full sm:w-auto flex-1 px-5 py-3 rounded-xl bg-coralx-500 hover:bg-coralx-600 text-white font-semibold text-sm transition-all shadow-lg shadow-coralx-500/20"
+              >
+                Pause 5 Seconds Before Sending
+              </button>
+              <button
+                onclick="resetPauseTimer()"
+                class="w-full sm:w-auto px-4 py-3 rounded-xl bg-navy-800 hover:bg-navy-700 text-slate-300 font-medium text-sm transition-all"
+              >
+                Reset
+              </button>
+            </div>
+
+            <!-- Progress bar -->
+            <div class="mt-4 h-2 w-full bg-navy-800 rounded-full overflow-hidden">
+              <div id="pauseBar" class="h-full w-0 bg-gradient-to-r from-coralx-500 to-cyanx-400 transition-all duration-100"></div>
+            </div>
+            <p id="pauseStatus" class="mt-3 text-xs text-slate-400">
+              Status: Ready. Hit pause to check context and real impact before replying.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CREATIVE CAMPAIGN MATERIALS & INSTAGRAM SHOWCASE -->
+  <section id="gallery" class="py-20 sm:py-28 bg-navy-900/40 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="text-cyanx-400 text-xs font-semibold uppercase tracking-widest">04 / Creative Campaign Materials</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-white">
+            @behindthescreen Poster &amp; Instagram Showcase
+          </h2>
+          <p class="mt-3 text-slate-300 text-sm sm:text-base">
+            Three poster concepts presented as live <span class="text-white font-medium">@behindthescreen</span> Instagram posts with simulated 3,000+ link clicks. Drop your local image files into the referenced filenames if hosting locally.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-navy-800 border border-slate-700 text-xs font-medium text-slate-300">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Total Simulated Clicks: <strong class="text-white">9,920+</strong>
+        </div>
+      </div>
+
+      <!-- 3 Asset Instagram Cards -->
+      <div class="grid md:grid-cols-3 gap-6 mb-16">
+        <!-- Asset 1 -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="px-4 py-3 flex items-center justify-between border-b border-slate-800/80">
+            <div class="flex items-center gap-2.5">
+              <div class="w-7 h-7 rounded-full bg-coralx-500/20 border border-coralx-500/40 flex items-center justify-center text-coralx-500 text-xs font-bold">B</div>
+              <div>
+                <div class="text-xs font-semibold text-white leading-tight">behindthescreen</div>
+                <div class="text-[10px] text-slate-400">Campus Noticeboard • Asset 01</div>
+              </div>
+            </div>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyanx-500/15 text-cyanx-400 font-semibold">3,180 clicks</span>
+          </div>
+          <div class="aspect-[4/5] bg-navy-950 flex flex-col items-center justify-center p-4 text-center border-b border-slate-800/80">
+            <img
+              src="a.jpg"
+              alt="Asset 1: JUST A JOKE? Campaign Launch and Awareness Poster"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              class="w-full h-full object-cover rounded-lg"
+            />
+            <div class="hidden flex-col items-center justify-center p-6 rounded-xl border border-dashed border-coralx-500/40 bg-navy-900/60 w-full h-full">
+              <div class="font-display text-2xl font-bold text-coralx-500 tracking-wide">JUST A JOKE?</div>
+              <p class="mt-2 text-xs text-slate-400">Place local file: <code class="text-cyanx-400">a.jpg</code></p>
+              <div class="mt-4 px-3 py-1 rounded bg-white text-navy-950 text-[10px] font-bold">QR PROTECTION GUIDE</div>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-300 mb-2">
+                <span class="font-semibold text-white">Asset 1: Launch &amp; Awareness</span>
+                <span class="text-slate-400">15.4K reach</span>
+              </div>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                “Just a joke” until it isn’t. Everyday group-chat comments leave a lasting impact. Explore the QR protection guide.
+              </p>
+            </div>
+            <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-cyanx-400 font-medium">
+              <span>#BehindTheScreen</span>
+              <span>428 saves</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Asset 2 -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="px-4 py-3 flex items-center justify-between border-b border-slate-800/80">
+            <div class="flex items-center gap-2.5">
+              <div class="w-7 h-7 rounded-full bg-cyanx-500/20 border border-cyanx-500/40 flex items-center justify-center text-cyanx-400 text-xs font-bold">B</div>
+              <div>
+                <div class="text-xs font-semibold text-white leading-tight">behindthescreen</div>
+                <div class="text-[10px] text-slate-400">PRAD461 Campaign • Asset 02</div>
+              </div>
+            </div>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-cyanx-500/15 text-cyanx-400 font-semibold">3,290 clicks</span>
+          </div>
+          <div class="aspect-[4/5] bg-navy-950 flex flex-col items-center justify-center p-4 text-center border-b border-slate-800/80">
+            <img
+              src="Behind the Screen, Beyond the Joke.jpg"
+              alt="Asset 2: Behind the Screen, Beyond the Joke Visual Identity Poster"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              class="w-full h-full object-cover rounded-lg"
+            />
+            <div class="hidden flex-col items-center justify-center p-6 rounded-xl border border-dashed border-cyanx-500/40 bg-navy-900/60 w-full h-full">
+              <div class="font-display text-xl font-bold text-cyanx-400">Behind the Screen,<br/>Beyond the Joke</div>
+              <p class="mt-2 text-xs text-slate-400">Visual Identity &amp; Drone/Network Concept</p>
+              <p class="mt-2 text-[10px] text-slate-500">Place local file: <code class="text-cyanx-400">Behind the Screen, Beyond the Joke.jpg</code></p>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-300 mb-2">
+                <span class="font-semibold text-white">Asset 2: Visual Identity</span>
+                <span class="text-slate-400">15.4K reach</span>
+              </div>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Challenging normalized cyberbullying and strengthening digital responsibility among young adults.
+              </p>
+            </div>
+            <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-cyanx-400 font-medium">
+              <span>#DigitalResponsibility</span>
+              <span>1,240 saves</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Asset 3 -->
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="px-4 py-3 flex items-center justify-between border-b border-slate-800/80">
+            <div class="flex items-center gap-2.5">
+              <div class="w-7 h-7 rounded-full bg-sky-500/20 border border-sky-500/40 flex items-center justify-center text-sky-400 text-xs font-bold">B</div>
+              <div>
+                <div class="text-xs font-semibold text-white leading-tight">behindthescreen</div>
+                <div class="text-[10px] text-slate-400">Split-Concept • Asset 03</div>
+              </div>
+            </div>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-coralx-500/15 text-coralx-500 font-semibold">3,450 clicks</span>
+          </div>
+          <div class="aspect-[4/5] bg-navy-950 flex flex-col items-center justify-center p-4 text-center border-b border-slate-800/80">
+            <img
+              src="Adsız tasarım.png"
+              alt="Asset 3: Pause Before You Hit Send Group Chat vs Real Impact Poster"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              class="w-full h-full object-cover rounded-lg"
+            />
+            <div class="hidden flex-col items-center justify-center p-6 rounded-xl border border-dashed border-sky-500/40 bg-navy-900/60 w-full h-full">
+              <div class="font-display text-xl font-bold text-white">PAUSE BEFORE YOU HIT SEND.</div>
+              <div class="mt-3 grid grid-cols-2 gap-2 w-full text-[10px]">
+                <div class="p-2 rounded bg-navy-800 text-slate-300">Group Chat</div>
+                <div class="p-2 rounded bg-cyanx-500/20 text-cyanx-300">Real Impact</div>
+              </div>
+              <p class="mt-3 text-[10px] text-slate-500">Place local file: <code class="text-cyanx-400">Adsız tasarım.png</code></p>
+            </div>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-300 mb-2">
+                <span class="font-semibold text-white">Asset 3: Group Chat vs. Real Impact</span>
+                <span class="text-slate-400">15.4K reach</span>
+              </div>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                One reply can ruin a week; one pause can change it. Take the 5-second pause before sharing screenshots.
+              </p>
+            </div>
+            <div class="mt-3 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-cyanx-400 font-medium">
+              <span>#PauseBeforeYouSend</span>
+              <span>485 saves</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Interactive 5-Slide Social Media Carousel Preview -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="text-coralx-500 text-xs font-semibold uppercase tracking-wider">Asset Format 2</span>
+            <h3 class="font-display text-2xl font-bold text-white">5-Slide Social Media Carousel</h3>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="changeSlide(-1)" class="px-3.5 py-2 rounded-lg bg-navy-800 hover:bg-navy-700 border border-slate-700 text-white text-sm font-medium transition-colors">← Prev</button>
+            <span id="slideCounter" class="text-xs font-mono text-slate-400 px-2">1 / 5</span>
+            <button onclick="changeSlide(1)" class="px-3.5 py-2 rounded-lg bg-cyanx-500 hover:bg-cyanx-400 text-navy-950 text-sm font-semibold transition-colors">Next →</button>
+          </div>
+        </div>
+
+        <div id="carouselSlide" class="rounded-2xl p-8 bg-gradient-to-br from-navy-950 to-navy-800 border border-slate-700/80 min-h-[180px] flex flex-col justify-center">
+          <div id="slideBadge" class="text-xs font-semibold uppercase tracking-widest text-cyanx-400 mb-2">Slide 1 of 5 • Hook</div>
+          <h4 id="slideTitle" class="font-display text-2xl sm:text-3xl font-bold text-white">Critique vs. Pile-On: Where Is the Line?</h4>
+          <p id="slideBody" class="mt-3 text-slate-300 max-w-2xl text-sm sm:text-base leading-relaxed">
+            Healthy debate holds ideas accountable. Online pile-ons target people under anonymity, turning “just joking” replies into real psychological harm.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CHANNELS, 4-WEEK TIMELINE & EVALUATION -->
+  <section id="timeline" class="py-20 sm:py-28 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-cyanx-400 text-xs font-semibold uppercase tracking-widest">05 / Channels &amp; Implementation Plan</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-white">
+          4-Week Rollout &amp; Strategic Channels
+        </h2>
+      </div>
+
+      <!-- Channels Grid -->
+      <div class="grid md:grid-cols-3 gap-6 mb-14">
+        <div class="rounded-2xl p-6 bg-navy-900 border border-slate-800">
+          <h3 class="font-display text-lg font-bold text-cyanx-400 mb-2">Instagram / TikTok</h3>
+          <p class="text-sm text-slate-300 mb-3">5-slide carousel, “critique vs. pile-on” clips, interactive polls.</p>
+          <span class="text-xs text-slate-400">Role: Peer reach, saves, and shares</span>
+        </div>
+        <div class="rounded-2xl p-6 bg-navy-900 border border-slate-800">
+          <h3 class="font-display text-lg font-bold text-coralx-500 mb-2">Campus Noticeboards</h3>
+          <p class="text-sm text-slate-300 mb-3">3-poster series with QR support &amp; protection guide.</p>
+          <span class="text-xs text-slate-400">Role: Physical visibility &amp; resource access</span>
+        </div>
+        <div class="rounded-2xl p-6 bg-navy-900 border border-slate-800">
+          <h3 class="font-display text-lg font-bold text-sky-400 mb-2">Student Clubs</h3>
+          <p class="text-sm text-slate-300 mb-3">“Boundaries &amp; Responsibility” mini-session &amp; chat charter.</p>
+          <span class="text-xs text-slate-400">Role: Institutional buy-in &amp; continuity</span>
+        </div>
+      </div>
+
+      <!-- 4-Week Timeline -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs font-semibold text-cyanx-400 uppercase mb-2">Week 1</div>
+          <h4 class="font-display text-lg font-bold text-white mb-2">Launch &amp; Baseline</h4>
+          <p class="text-sm text-slate-300">Baseline survey, poster placement, launch carousel, confirming student club partners.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs font-semibold text-coralx-500 uppercase mb-2">Weeks 2–3</div>
+          <h4 class="font-display text-lg font-bold text-white mb-2">Activation &amp; Education</h4>
+          <p class="text-sm text-slate-300">Dilemma-driven short videos, moderation/protection guide rollout, club mini-sessions.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs font-semibold text-emerald-400 uppercase mb-2">Week 4</div>
+          <h4 class="font-display text-lg font-bold text-white mb-2">Evaluation &amp; Wrap</h4>
+          <p class="text-sm text-slate-300">Post-campaign survey, QR &amp; engagement audit, class presentation, wrap summary.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER: EVALUATION & REFERENCES -->
+  <footer class="py-16 bg-navy-950 text-slate-400 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 pb-10 border-b border-slate-800">
+        <div>
+          <h3 class="font-display text-base font-bold text-white mb-3">Evaluation &amp; Measurement Plan</h3>
+          <p class="leading-relaxed mb-2">
+            <strong class="text-slate-200">Quantitative:</strong> Reach, impressions, save/share rates, QR scans, and workshop attendance.
+          </p>
+          <p class="leading-relaxed">
+            <strong class="text-slate-200">Qualitative &amp; Impact:</strong> Pre/post shifts in harm perception, protection confidence, and adopted student club guidelines.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-display text-base font-bold text-white mb-3">References</h3>
+          <ul class="space-y-1.5 text-xs leading-relaxed">
+            <li>• Cyberbullying Research Center (2025). Summary of our cyberbullying research (2007–2025).</li>
+            <li>• European Union Children’s Participation Platform (2025). Findings from the consultation on cyberbullying.</li>
+            <li>• EU Kids Online (2026). Use, views and worries on age bans on social media (Report 2/2026).</li>
+            <li>• European Union Agency for Fundamental Rights / FRA (2026). Europeans deeply concerned about children’s use of social media.</li>
+            <li>• Bystander Intervention Literature (2022). The severity of cyberbullying affects bystander intervention among college students.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>PRAD461 Social Responsibility Campaign Management • Behind the Screen, Beyond the Joke (#BehindTheScreen)</div>
+        <div>© 2026 Student Group Project</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // 5-Second Pause Timer Logic
+    let pauseInterval = null;
+    function startPauseTimer() {
+      const btn = document.getElementById('pauseBtn');
+      const bar = document.getElementById('pauseBar');
+      const status = document.getElementById('pauseStatus');
+
+      if (pauseInterval) clearInterval(pauseInterval);
+      let elapsed = 0;
+      const total = 5000;
+      btn.disabled = true;
+      btn.classList.add('opacity-70', 'cursor-not-allowed');
+
+      pauseInterval = setInterval(() => {
+        elapsed += 100;
+        const pct = Math.min((elapsed / total) * 100, 100);
+        bar.style.width = pct + '%';
+        const remaining = ((total - elapsed) / 1000).toFixed(1);
+        status.textContent = `Pausing... ${remaining}s left. Ask yourself: Is this helpful, verified, and fair?`;
+
+        if (elapsed >= total) {
+          clearInterval(pauseInterval);
+          btn.disabled = false;
+          btn.classList.remove('opacity-70', 'cursor-not-allowed');
+          status.innerHTML = `<span class="text-emerald-400 font-semibold">Pause complete!</span> You chose context over impulse. Consider replying privately in DMs or letting the thread cool down.`;
+        }
+      }, 100);
+    }
+
+    function resetPauseTimer() {
+      if (pauseInterval) clearInterval(pauseInterval);
+      const btn = document.getElementById('pauseBtn');
+      document.getElementById('pauseBar').style.width = '0%';
+      btn.disabled = false;
+      btn.classList.remove('opacity-70', 'cursor-not-allowed');
+      document.getElementById('pauseStatus').textContent = 'Status: Ready. Hit pause to check context and real impact before replying.';
+    }
+
+    // Interactive 5-Slide Carousel
+    const slides = [
+      {
+        badge: 'Slide 1 of 5 • Hook',
+        title: 'Critique vs. Pile-On: Where Is the Line?',
+        body: 'Healthy debate holds ideas accountable. Online pile-ons target people under anonymity, turning “just joking” replies into real psychological harm.'
+      },
+      {
+        badge: 'Slide 2 of 5 • Context',
+        title: 'Decontextualized Screenshots Spread Fast',
+        body: 'A single out-of-context screenshot in a 40-person group chat can fracture a peer’s standing, relationships, and sense of safety.'
+      },
+      {
+        badge: 'Slide 3 of 5 • Action',
+        title: 'Take the 5-Second Pause Before Hitting Send',
+        body: 'Slow down the impulse to pile on. Check the source, verify context, and refuse to forward non-consensual screenshots.'
+      },
+      {
+        badge: 'Slide 4 of 5 • Toolkit',
+        title: 'Personal Protection Boundaries',
+        body: 'Use comment and notification limits, preserve evidence responsibly, check in with peers, and share mental-health referral links.'
+      },
+      {
+        badge: 'Slide 5 of 5 • CTA',
+        title: 'One Pause Can Change a Week.',
+        body: 'Scan the campus QR guide, adopt the #BehindTheScreen chat charter in your student club, and support peers privately in DMs.'
+      }
+    ];
+    let currentSlide = 0;
+
+    function changeSlide(direction) {
+      currentSlide = (currentSlide + direction + slides.length) % slides.length;
+      const s = slides[currentSlide];
+      document.getElementById('slideCounter').textContent = `${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('slideBadge').textContent = s.badge;
+      document.getElementById('slideTitle').textContent = s.title;
+      document.getElementById('slideBody').textContent = s.body;
+    }
+  </script>
+</body>
+</html>
